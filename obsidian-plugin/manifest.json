@@ -1,0 +1,9 @@
+{
+  "id": "cart-obsidian-bridge",
+  "name": "Cart Obsidian Bridge",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Send selected text from Obsidian to Cart app and preserve the source note link.",
+  "author": "Cart Plugin",
+  "isDesktopOnly": true
+}
